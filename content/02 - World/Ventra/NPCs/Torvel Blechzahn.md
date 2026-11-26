@@ -14,6 +14,7 @@ languages:
 race: Dwarf
 organizations:
   - "[[Derk Belaks Handelsgesellschaft]]"
+publish: true
 ---
 # `=this.file.name`
 

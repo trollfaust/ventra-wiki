@@ -15,6 +15,7 @@ languages:
   - "[[Khelisch]]"
   - "[[Helisch]]"
 race: Kalashtar
+publish: true
 ---
 # `=this.file.name`
 

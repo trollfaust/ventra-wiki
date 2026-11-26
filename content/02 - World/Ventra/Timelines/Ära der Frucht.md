@@ -6,6 +6,7 @@ aliases:
 condition:
 occupation:
 location:
+publish: true
 ---
 # `=this.file.name`
 

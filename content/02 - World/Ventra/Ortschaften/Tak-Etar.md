@@ -11,6 +11,7 @@ art: 99 - Meta/Resources/Utility/Placeholder_Town.webp
 population: 1500
 languages:
   - "[[Xyraxisch]]"
+publish: true
 ---
 # `=this.file.name`
 

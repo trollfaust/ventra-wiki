@@ -12,6 +12,7 @@ governmenttype:
   - Oligarchie
 languages:
   - "[[Ba-El]]"
+publish: true
 ---
 # `=this.file.name`
 

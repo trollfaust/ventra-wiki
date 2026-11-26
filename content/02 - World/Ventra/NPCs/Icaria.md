@@ -12,6 +12,7 @@ languages:
   - "[[Mondzunge]]"
 party:
   - "[[Sunlight Legacy]]"
+publish: true
 ---
 # `=this.file.name`
 

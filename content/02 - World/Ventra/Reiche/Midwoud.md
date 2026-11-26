@@ -14,6 +14,7 @@ languages:
 governmenttype:
   - Matriarchat
   - Meritokratie
+publish: true
 ---
 # `=this.file.name`
 

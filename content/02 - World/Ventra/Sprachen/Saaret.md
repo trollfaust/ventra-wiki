@@ -2,6 +2,7 @@
 tags:
   - "#Language"
 aliases:
+publish: true
 ---
 # `=this.file.name`
 

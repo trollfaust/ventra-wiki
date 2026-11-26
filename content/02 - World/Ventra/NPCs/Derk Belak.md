@@ -15,6 +15,7 @@ languages:
   - "[[Khelisch]]"
 organizations:
   - "[[Derk Belaks Handelsgesellschaft]]"
+publish: true
 ---
 # `=this.file.name`
 

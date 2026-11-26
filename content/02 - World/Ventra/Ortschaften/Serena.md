@@ -16,6 +16,7 @@ export:
   - Stein
 import:
   - Stein
+publish: true
 ---
 # `=this.file.name`
 

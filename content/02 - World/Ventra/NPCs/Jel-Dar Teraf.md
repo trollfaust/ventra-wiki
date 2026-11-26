@@ -12,6 +12,7 @@ art: 99 - Meta/Resources/Utility/Placeholder_Person.webp
 languages:
   - "[[Xyraxisch]]"
 race: Genasi
+publish: true
 ---
 # `=this.file.name`
 

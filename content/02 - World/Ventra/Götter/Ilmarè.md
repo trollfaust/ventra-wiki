@@ -8,6 +8,7 @@ condition: Gesund
 domains:
 location:
 art: 99 - Meta/Resources/Utility/Placeholder_Deity.webp
+publish: true
 ---
 # `=this.file.name`
 

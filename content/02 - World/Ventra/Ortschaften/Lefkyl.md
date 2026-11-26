@@ -18,6 +18,7 @@ import:
   - Stein
 languages:
   - "[[Xyraxisch]]"
+publish: true
 ---
 # `=this.file.name`
 

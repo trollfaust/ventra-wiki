@@ -9,6 +9,7 @@ ruler:
 location:
   - "[[Ojia]]"
 art: 99 - Meta/Resources/Utility/Placeholder_Organisation.webp
+publish: true
 ---
 # `=this.file.name`
 

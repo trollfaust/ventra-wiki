@@ -13,6 +13,7 @@ governmenttype:
   - Monarchie
 languages:
   - "[[Helisch]]"
+publish: true
 ---
 # `=this.file.name`
 

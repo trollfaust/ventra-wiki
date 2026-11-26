@@ -17,6 +17,7 @@ export:
   - Fische
 import:
   - Getreide
+publish: true
 ---
 # `=this.file.name`
 

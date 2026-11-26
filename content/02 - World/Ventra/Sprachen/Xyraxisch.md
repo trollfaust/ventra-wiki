@@ -3,6 +3,7 @@ tags:
   - "#Language"
 aliases:
 parent: []
+publish: true
 ---
 # `=this.file.name`
 

@@ -13,6 +13,7 @@ languages:
   - "[[Xyraxisch]]"
 governmenttype:
   - Magokratie
+publish: true
 ---
 # `=this.file.name`
 

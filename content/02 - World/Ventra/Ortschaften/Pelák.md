@@ -17,6 +17,7 @@ export:
 import:
   - Holz
   - Kohle
+publish: true
 ---
 # `=this.file.name`
 

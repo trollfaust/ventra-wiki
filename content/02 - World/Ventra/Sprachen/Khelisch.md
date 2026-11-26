@@ -4,6 +4,7 @@ tags:
 aliases:
 parent:
   - "[[Xyraxisch]]"
+publish: true
 ---
 # `=this.file.name`
 

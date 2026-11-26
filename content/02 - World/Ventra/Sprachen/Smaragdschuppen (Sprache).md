@@ -4,6 +4,7 @@ tags:
 aliases:
 parent:
   - "[[Schuppenzungen]]"
+publish: true
 ---
 # `=this.file.name`
 

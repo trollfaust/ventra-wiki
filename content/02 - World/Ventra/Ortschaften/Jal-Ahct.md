@@ -17,6 +17,7 @@ export:
   - Waffen
 import:
   - Getreide
+publish: true
 ---
 # `=this.file.name`
 

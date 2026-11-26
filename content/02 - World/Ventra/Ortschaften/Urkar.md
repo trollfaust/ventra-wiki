@@ -18,6 +18,7 @@ export:
   - Lehm
 import:
   - Holz
+publish: true
 ---
 # `=this.file.name`
 

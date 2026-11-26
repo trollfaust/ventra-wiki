@@ -17,6 +17,7 @@ export:
 import:
   - Holz
   - Getreide
+publish: true
 ---
 # `=this.file.name`
 

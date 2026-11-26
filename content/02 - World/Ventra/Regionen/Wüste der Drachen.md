@@ -9,6 +9,7 @@ dominion:
 location:
   - "[[Süd Ventra]]"
 art: 99 - Meta/Resources/Utility/Placeholder_Land.webp
+publish: true
 ---
 # `=this.file.name`
 

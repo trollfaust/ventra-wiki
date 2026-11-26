@@ -20,6 +20,7 @@ export:
   - Kohle
 import:
   - Getreide
+publish: true
 ---
 # `=this.file.name`
 

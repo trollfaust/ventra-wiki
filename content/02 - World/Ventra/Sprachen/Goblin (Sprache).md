@@ -4,6 +4,7 @@ tags:
 aliases:
 parent:
   - "[[Draconic]]"
+publish: true
 ---
 # `=this.file.name`
 

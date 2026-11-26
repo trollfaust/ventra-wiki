@@ -12,6 +12,7 @@ languages:
   - "[[Vankyst]]"
 governmenttype:
   - Demokratie
+publish: true
 ---
 # `=this.file.name`
 

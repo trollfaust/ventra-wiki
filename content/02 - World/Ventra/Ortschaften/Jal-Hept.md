@@ -17,6 +17,7 @@ export:
 import:
   - Getreide
   - Wolle
+publish: true
 ---
 # `=this.file.name`
 

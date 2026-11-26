@@ -12,6 +12,7 @@ languages:
   - "[[Elendrisch]]"
 governmenttype:
   - Oligarchie
+publish: true
 ---
 # `=this.file.name`
 

@@ -19,6 +19,7 @@ languages:
 organizations:
   - "[[Sunlight Transport]]"
 race: Walrossfolk
+publish: true
 ---
 # `=this.file.name`
 

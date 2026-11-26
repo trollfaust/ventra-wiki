@@ -18,6 +18,7 @@ export:
 import:
   - Kohle
 population: 12000
+publish: true
 ---
 # `=this.file.name`
 

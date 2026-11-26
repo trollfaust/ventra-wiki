@@ -12,6 +12,7 @@ languages:
   - "[[Khar]]"
 governmenttype:
   - Autokratie
+publish: true
 ---
 # `=this.file.name`
 

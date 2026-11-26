@@ -13,6 +13,7 @@ languages:
   - "[[Xyraxisch]]"
   - "[[Helisch]]"
   - "[[Khelisch]]"
+publish: true
 ---
 # `=this.file.name`
 

@@ -14,6 +14,7 @@ languages:
   - "[[Draconic]]"
   - "[[Saaret]]"
 race: Ork
+publish: true
 ---
 # `=this.file.name`
 

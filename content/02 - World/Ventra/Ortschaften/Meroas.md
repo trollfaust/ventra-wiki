@@ -11,6 +11,7 @@ location:
 art: 99 - Meta/Resources/Utility/Placeholder_Town.webp
 languages:
   - "[[Xyraxisch]]"
+publish: true
 ---
 # `=this.file.name`
 

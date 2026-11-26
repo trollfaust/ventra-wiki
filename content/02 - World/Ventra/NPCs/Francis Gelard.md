@@ -15,6 +15,7 @@ languages:
   - "[[Draconic]]"
   - "[[Saaret]]"
 race: Human
+publish: true
 ---
 # `=this.file.name`
 

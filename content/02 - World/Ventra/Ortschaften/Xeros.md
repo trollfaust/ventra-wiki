@@ -17,6 +17,7 @@ export:
   - Medizinische Pflanzen
 import:
   - Stein
+publish: true
 ---
 # `=this.file.name`
 

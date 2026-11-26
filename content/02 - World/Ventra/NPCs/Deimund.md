@@ -13,6 +13,7 @@ languages:
   - "[[Helisch]]"
   - "[[Xyraxisch]]"
 race: Dwarf
+publish: true
 ---
 # `=this.file.name`
 

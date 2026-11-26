@@ -12,6 +12,7 @@ languages:
   - "[[Saaret]]"
 governmenttype:
   - Eidgenossenschaft
+publish: true
 ---
 # `=this.file.name`
 

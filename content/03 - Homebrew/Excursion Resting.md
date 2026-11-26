@@ -2,6 +2,7 @@
 tags:
   - "#Homebrew"
 aliases:
+publish: true
 ---
 # `=this.file.name`
 

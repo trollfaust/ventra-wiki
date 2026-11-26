@@ -15,6 +15,7 @@ export:
   - Getreide
 import:
   - Stein
+publish: true
 ---
 # `=this.file.name`
 

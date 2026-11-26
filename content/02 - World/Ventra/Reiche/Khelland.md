@@ -15,6 +15,7 @@ languages:
 governmenttype:
   - Gerontokratie
   - Monarchie
+publish: true
 ---
 # `=this.file.name`
 
