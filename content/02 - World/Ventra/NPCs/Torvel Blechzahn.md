@@ -22,9 +22,9 @@ publish: true
 > Kindheitsfreund von Backarias ist der Zwerg Torvel
 
 ## Infos
-| Zustand | Standort | Sprachen | Beruf | Spezies | Organisation | Gruppe | Art |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|`INPUT[Condition][:condition]`|`INPUT[inlineListSuggester(optionQuery(#Location AND !"99 - Meta"), useLinks(partial)):location]`|`INPUT[inlineListSuggester(optionQuery(#Organization OR #Language AND !"99 - Meta"), useLinks(partial)):languages]`|`INPUT[Occupation][inlineListSuggester:occupation]`|`INPUT[Race][suggester:race]`|`INPUT[inlineListSuggester(optionQuery(#Organisation AND !"99 - Meta"), useLinks(partial)):organizations]`|`INPUT[inlineListSuggester(optionQuery(#Gruppe AND !"99 - Meta"), useLinks(partial)):party]`|`INPUT[imageSuggester(class(input-image),optionQuery("")):art]`|
+| Zustand | Standort | Sprachen | Beruf | Spezies | Organisation | Gruppe | Art | Öffentlich |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|`INPUT[Condition][:condition]`|`INPUT[inlineListSuggester(optionQuery(#Location AND !"99 - Meta"), useLinks(partial)):location]`|`INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):languages]`|`INPUT[Occupation][inlineListSuggester:occupation]`|`INPUT[Race][suggester:race]`|`INPUT[inlineListSuggester(optionQuery(#Organisation AND !"99 - Meta"), useLinks(partial)):organizations]`|`INPUT[inlineListSuggester(optionQuery(#Gruppe AND !"99 - Meta"), useLinks(partial)):party]`|`INPUT[imageSuggester(class(input-image),optionQuery("")):art]`|`INPUT[toggle:publish]`|
 Zwerg, etwa so alt wie [[Backarias Eisenbart|Backarias]]. Angestellter bei [[Derk Belaks Handelsgesellschaft]]. Kein Firmenchef, mittlere Ebene, viel unterwegs.
 
 ### Beziehung [[Backarias Eisenbart|Backarias]]
@@ -40,6 +40,7 @@ Torvel hat das gemerkt. Er hat es einmal [[Backarias Eisenbart|Backarias]] gesag
 Torvel hat einmal für [[Backarias Eisenbart|Backarias]] gebürgt, bei einem Auftrag für die [[Derk Belaks Handelsgesellschaft|Gesellschaft]]. Es ist schiefgegangen, und Torvel hat es bezahlt. Er hat es
 [[Backarias Eisenbart|Backarias]] nie in Rechnung gestellt und auch nicht vergessen. [[Backarias Eisenbart|Backarias]] hält es für Materialpech und nicht für seine Schuld.
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

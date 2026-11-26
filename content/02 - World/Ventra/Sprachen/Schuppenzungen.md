@@ -11,9 +11,11 @@ publish: true
 
 ## Infos
 Übergeordnete Sprache: `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):parent]`
+Öffentlich: `INPUT[toggle:publish]`
 
 Keine wirkliche Sprache, ist Schuppenzungen ein Begriff welcher die gemeinsamen Wurzeln der verschiedenen Sprachen der [[Lizardfolk]] Clans in [[Süd Ventra]] beschreibt.
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

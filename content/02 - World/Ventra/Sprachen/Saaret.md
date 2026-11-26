@@ -11,9 +11,11 @@ publish: true
 
 ## Infos
 Übergeordnete Sprache: `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):parent]`
+Öffentlich: `INPUT[toggle:publish]`
 
 Schon immer etwas abgelegen, wurde auf den [[Inseln der Einsamkeit]] hauptsächlich Saaret gesprochen. Heutzutage wird hier, dank sich immer mehr Handel mit den anderen Reichen, aber immer mehr [[Xyraxisch]] gesprochen.
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

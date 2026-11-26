@@ -11,9 +11,11 @@ publish: true
 
 ## Infos
 Übergeordnete Sprache: `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):parent]`
+Öffentlich: `INPUT[toggle:publish]`
 
 Da [[Elendria]] während der Herrschaft des [[Xyrax Imperium|Xyrax Imperiums]] sich am meisten gegen dessen Herrschaft wehrte, wurde Elendrisch auch während der [[Ära des Krieges]] mehr als [[Xyraxisch]] im Südöstlichen Gebiet von [[Nord Ventra]] gesprochen. Bis heute ist Elendrisch die dominante Sprache im [[Land des grünen Rates]].
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

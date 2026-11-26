@@ -11,9 +11,11 @@ publish: true
 
 ## Infos
 Übergeordnete Sprache: `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):parent]`
+Öffentlich: `INPUT[toggle:publish]`
 
 In [[Midwoud]] hat sich neben [[Xyraxisch]] welche die Amtssprache ist, Mondzunge von [[Mondschimmer]] aus ausgebreitet. Als eher altertümliche Sprache ist Mondzunge die alltags Sprache in [[Midwoud]]. Mondzunge besteht weniger aus Worten und mehr aus Zungenschnelzern und ähnlichen Lauten.
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

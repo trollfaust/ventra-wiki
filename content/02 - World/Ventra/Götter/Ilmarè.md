@@ -16,12 +16,13 @@ publish: true
 > Kurzbeschreibung zum vorlesen hier rein
 
 ## Infos
-| Zustand | Aliases | Standort | Domains | Sprachen | Art |
-| --- | --- | --- | --- | --- | --- |
-|`INPUT[Condition][:condition]`|`INPUT[list:aliases]`|`INPUT[inlineListSuggester(optionQuery(#Location AND !"99 - Meta"), useLinks(partial)):location]`|`INPUT[inlineListSuggester(optionQuery(#Domain AND !"99 - Meta"), useLinks(partial)):domains]`|`INPUT[inlineListSuggester(optionQuery(#Organization OR #Language AND !"99 - Meta"), useLinks(partial)):languages]`|`INPUT[imageSuggester(class(input-image),optionQuery("")):art]`|
+| Zustand | Aliases | Standort | Domains | Sprachen | Art | Öffentlich |
+| --- | --- | --- | --- | --- | --- | --- |
+|`INPUT[Condition][:condition]`|`INPUT[list:aliases]`|`INPUT[inlineListSuggester(optionQuery(#Location AND !"99 - Meta"), useLinks(partial)):location]`|`INPUT[inlineListSuggester(optionQuery(#Domain AND !"99 - Meta"), useLinks(partial)):domains]`|`INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):languages]`|`INPUT[imageSuggester(class(input-image),optionQuery("")):art]`|`INPUT[toggle:publish]`|
 
 #TODO: siehe Aya Backstory
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

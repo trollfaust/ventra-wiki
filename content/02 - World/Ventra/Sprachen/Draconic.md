@@ -11,9 +11,11 @@ publish: true
 
 ## Infos
 Übergeordnete Sprache: `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):parent]`
+Öffentlich: `INPUT[toggle:publish]`
 
 Als uralte Sprache der [[Drachen]], wird sie bis heute als Sprache der Gelehrten angesehen und gesprochen. Entsprechend findet man Draconic überall gesprochen aber besonders an der [[Universität der Künste]]. Hier wird sie als offizielle Amtssprache genutzt.
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

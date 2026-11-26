@@ -16,14 +16,15 @@ publish: true
 > Eine Söldner Gruppe im Xyraxischen Reich, welche hauptsächlich zur See agiert.
 
 ## Infos
-| Typ | Oberhaupt | Übergeordnet | Hauptort | Verehren | Art |
-| --- | --- | --- | --- | --- | --- |
-|`INPUT[OrganizationType][inlineListSuggester:type]`|`INPUT[inlineListSuggester(optionQuery(#Character AND !"99 - Meta"), useLinks(partial)):ruler]`|`INPUT[inlineListSuggester(optionQuery(#Organization AND !"99 - Meta"), useLinks(partial)):parent]`|`INPUT[inlineListSuggester(optionQuery(#Location AND !"99 - Meta"), useLinks(partial)):location]`|`INPUT[inlineListSuggester(optionQuery(#Character AND !"99 - Meta"), useLinks(partial)):worship]`|`INPUT[imageSuggester(class(input-image),optionQuery("")):art]`|
+| Typ | Oberhaupt | Übergeordnet | Hauptort | Verehren | Art | Öffentlich |
+| --- | --- | --- | --- | --- | --- | --- |
+|`INPUT[OrganizationType][inlineListSuggester:type]`|`INPUT[inlineListSuggester(optionQuery(#Character AND !"99 - Meta"), useLinks(partial)):ruler]`|`INPUT[inlineListSuggester(optionQuery(#Organisation AND !"99 - Meta"), useLinks(partial)):parent]`|`INPUT[inlineListSuggester(optionQuery(#Location AND !"99 - Meta"), useLinks(partial)):location]`|`INPUT[inlineListSuggester(optionQuery(#Character AND !"99 - Meta"), useLinks(partial)):worship]`|`INPUT[imageSuggester(class(input-image),optionQuery("")):art]`|`INPUT[toggle:publish]`|
 Eine Söldner Gruppe im [[Xyraxisches Reich|Xyraxischen Reich]], welche unter anderem von der Regierung angeheuert wird um Häfen zu schützen und Piraten zur Strecke zu bringen.
 
 ### Aktuelle Orte/Aufträge
 - beschützen den Hafen von [[Tak-Etar]]
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

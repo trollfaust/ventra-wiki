@@ -13,9 +13,11 @@ publish: true
 
 ## Infos
 Übergeordnete Sprache: `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):parent]`
+Öffentlich: `INPUT[toggle:publish]`
 
 Der Clan der [[Smaragdschuppen]], ein Clan von [[Lizardfolk]] im Dschungel von [[Süd Ventra]], spricht seine eigene Sprache.
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

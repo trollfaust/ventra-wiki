@@ -13,9 +13,11 @@ publish: true
 
 ## Infos
 Übergeordnete Sprache: `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):parent]`
+Öffentlich: `INPUT[toggle:publish]`
 
 Helisch ist eine "Schwesternsprache" zu [[Khelisch]] und wird hauptsächlich im [[Königreich Heldam]] gesprochen.
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

@@ -13,9 +13,11 @@ publish: true
 
 ## Infos
 Übergeordnete Sprache: `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):parent]`
+Öffentlich: `INPUT[toggle:publish]`
 
 Khelisch ist die Amtssprache in [[Khelland]]. Sie ist eine Sprache die sich aus [[Xyraxisch]] entwickelt hat.
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

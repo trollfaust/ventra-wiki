@@ -13,9 +13,11 @@ publish: true
 
 ## Infos
 Übergeordnete Sprache: `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):parent]`
+Öffentlich: `INPUT[toggle:publish]`
 
 Die Sprache der wilden [[Goblin|Goblins]], welche man überall auf [[Ventra]] in der Wildniss antreffen kann. Sie basiert auf einer sehr einfachen Variante von [[Draconic]].
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

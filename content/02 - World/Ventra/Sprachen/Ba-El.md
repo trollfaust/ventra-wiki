@@ -11,9 +11,11 @@ publish: true
 
 ## Infos
 Übergeordnete Sprache: `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):parent]`
+Öffentlich: `INPUT[toggle:publish]`
 
 Im [[Bund der Sieben]] haben sich die ursprünglichen Sprachen der [[Die sieben Clans|sieben Clans]] vermischt und Ba-El gebildet.
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

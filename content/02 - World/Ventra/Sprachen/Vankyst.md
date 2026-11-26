@@ -11,9 +11,11 @@ publish: true
 
 ## Infos
 Übergeordnete Sprache: `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):parent]`
+Öffentlich: `INPUT[toggle:publish]`
 
 Vankyst ist ein relativ junge Sprache und entstand erst zu beginn der [[Ära der Hoffnung]] als das [[Xyrax Imperium]] zerbrach. Sie hat sich schnell als Amtssprache am der [[Sonnen-Küste]] durchgesetzt.
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

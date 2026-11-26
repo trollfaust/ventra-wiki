@@ -11,9 +11,9 @@ publish: true
 # `=this.file.name`
 
 ## Infos
-| Orte | Übergeordnet |
-| --- | --- |
-|`INPUT[inlineListSuggester(optionQuery(#Location AND !"99 - Meta"), useLinks(partial)):locations]`|`INPUT[inlineListSuggester(optionQuery(#Story AND !"99 - Meta"), useLinks(partial)):parent]`|
+| Orte | Übergeordnet | Öffentlich |
+| --- | --- | --- |
+|`INPUT[inlineListSuggester(optionQuery(#Location AND !"99 - Meta"), useLinks(partial)):locations]`|`INPUT[inlineListSuggester(optionQuery(#Story AND !"99 - Meta"), useLinks(partial)):parent]`|`INPUT[toggle:publish]`|
 Die Ära der Frucht startet im Jahr -1437 und endet mit dem Jahr -1.
 ## Timeline
 
@@ -21,3 +21,4 @@ Die Ära der Frucht startet im Jahr -1437 und endet mit dem Jahr -1.
 Ära des Krieges
 dateDisplayFormat: {day}/{month}/{year}
 ```
+

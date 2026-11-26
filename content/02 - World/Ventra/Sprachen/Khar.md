@@ -11,9 +11,11 @@ publish: true
 
 ## Infos
 Übergeordnete Sprache: `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):parent]`
+Öffentlich: `INPUT[toggle:publish]`
 
 In den [[Die Ostlande|Ostlanden]] wird von vielen dort ansässigen Clans Khar gesprochen, auch wenn jeder Clan wahrscheinlich seine eigene Abwandlung davon hat.
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

@@ -12,10 +12,12 @@ publish: true
 
 ## Infos
 Übergeordnete Sprache: `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):parent]`
+Öffentlich: `INPUT[toggle:publish]`
 
 Xyraxisch wird in allen großen Reichen in [[Ventra]] gesprochen. Xyraxisch kommt aus dem [[Xyraxisches Reich|Xyraxischen Reich]].
 
 ## Sonstiges
+
 
 
 > [!note|bg-c-blue]- Tabellen

@@ -28,9 +28,9 @@ publish: true
 > Geboren aus den Resten des Xyrax Imperiums ist das Xyraxische Reich Technologie fokussiert.
 
 ## Infos
-| Typ | Sub-Type | Übergeordnet | Bevölkerungszahl | Herrschaft | Regierungsform | Import | Export | Sprachen | Art |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `INPUT[LocationType][inlineSelect:type]` | `INPUT[LandType][inlineListSuggester:subType]`(Land)<br>`INPUT[SettlementType][inlineListSuggester:subType]`(Ortschaft)<br>`INPUT[POIType][inlineListSuggester:subType]`(POI) | `INPUT[inlineListSuggester(optionQuery(#Location AND !"99 - Meta"), useLinks(partial)):location]` | `INPUT[number:population]` | `INPUT[inlineListSuggester(optionQuery(#Organization OR #Character AND !"99 - Meta"), useLinks(partial)):dominion]` | `INPUT[GovernmentType][inlineListSuggester:governmenttype]` | `INPUT[Goods][inlineListSuggester:import]` | `INPUT[Goods][inlineListSuggester:export]` | `INPUT[inlineListSuggester(optionQuery(#Organization OR #Language AND !"99 - Meta"), useLinks(partial)):languages]` | `INPUT[imageSuggester(class(input-image),optionQuery("")):art]` |
+| Typ | Sub-Type | Übergeordnet | Bevölkerungszahl | Herrschaft | Regierungsform | Import | Export | Sprachen | Art | Öffentlich |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `INPUT[LocationType][inlineSelect:type]` | `INPUT[LandType][inlineListSuggester:subType]`(Land)<br>`INPUT[SettlementType][inlineListSuggester:subType]`(Ortschaft)<br>`INPUT[POIType][inlineListSuggester:subType]`(POI) | `INPUT[inlineListSuggester(optionQuery(#Location AND !"99 - Meta"), useLinks(partial)):location]` | `INPUT[number:population]` | `INPUT[inlineListSuggester(optionQuery(#Organisation OR #Character AND !"99 - Meta"), useLinks(partial)):dominion]` | `INPUT[GovernmentType][inlineListSuggester:governmenttype]` | `INPUT[Goods][inlineListSuggester:import]` | `INPUT[Goods][inlineListSuggester:export]` | `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):languages]` | `INPUT[imageSuggester(class(input-image),optionQuery("")):art]` | `INPUT[toggle:publish]` |
 
 
 Auch wenn das Xyraxische Reich noch eine relativ junge Nation ist, blickt es doch auf eine weite Vergangenheit zurück, da es aus dem [[Xyrax Imperium]] hervorging.
@@ -50,6 +50,7 @@ Das Xyraxische Reich umfasst den Großteil der [[Splitterlande]] und grenzt im N
 #### Hauptstadt
 [[Xyrax]]
 ## Sonstiges
+
 
 > [!note|bg-c-blue]- Tabellen
 > ``` dataview
@@ -73,6 +74,6 @@ Das Xyraxische Reich umfasst den Großteil der [[Splitterlande]] und grenzt im N
 > ``` dataview
 > TABLE WITHOUT ID link(file.name) AS Quest, status AS Status
 > FROM !"99 - Meta"
-> WHERE contains(location, this.file.link) AND contains(tags, "#Story")
+> WHERE (contains(locations, this.file.link) OR contains(location, this.file.link)) AND contains(tags, "#Story")
 > SORT file.name ASC
 > ```

@@ -17,13 +17,14 @@ publish: true
 > Eine riesige Wüste nimmt einen Großteil Süd Ventras ein, die Wüste der Drachen.
 
 ## Infos
-| Typ | Sub-Type | Übergeordnet | Bevölkerungszahl | Herrschaft | Regierungsform | Import | Export | Sprachen | Art |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `INPUT[LocationType][inlineSelect:type]` | `INPUT[LandType][inlineListSuggester:subType]`(Land)<br>`INPUT[SettlementType][inlineListSuggester:subType]`(Ortschaft)<br>`INPUT[POIType][inlineListSuggester:subType]`(POI) | `INPUT[inlineListSuggester(optionQuery(#Location AND !"99 - Meta"), useLinks(partial)):location]` | `INPUT[number:population]` | `INPUT[inlineListSuggester(optionQuery(#Organization OR #Character AND !"99 - Meta"), useLinks(partial)):dominion]` | `INPUT[GovernmentType][inlineListSuggester:governmenttype]` | `INPUT[Goods][inlineListSuggester:import]` | `INPUT[Goods][inlineListSuggester:export]` | `INPUT[inlineListSuggester(optionQuery(#Organization OR #Language AND !"99 - Meta"), useLinks(partial)):languages]` | `INPUT[imageSuggester(class(input-image),optionQuery("")):art]` |
+| Typ | Sub-Type | Übergeordnet | Bevölkerungszahl | Herrschaft | Regierungsform | Import | Export | Sprachen | Art | Öffentlich |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `INPUT[LocationType][inlineSelect:type]` | `INPUT[LandType][inlineListSuggester:subType]`(Land)<br>`INPUT[SettlementType][inlineListSuggester:subType]`(Ortschaft)<br>`INPUT[POIType][inlineListSuggester:subType]`(POI) | `INPUT[inlineListSuggester(optionQuery(#Location AND !"99 - Meta"), useLinks(partial)):location]` | `INPUT[number:population]` | `INPUT[inlineListSuggester(optionQuery(#Organisation OR #Character AND !"99 - Meta"), useLinks(partial)):dominion]` | `INPUT[GovernmentType][inlineListSuggester:governmenttype]` | `INPUT[Goods][inlineListSuggester:import]` | `INPUT[Goods][inlineListSuggester:export]` | `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):languages]` | `INPUT[imageSuggester(class(input-image),optionQuery("")):art]` | `INPUT[toggle:publish]` |
 
 
 Östlich der [[Die Drachenberge|Drachenberge]] liegt die Wüste der Drachen. Hier findet man nur wenig Leben, die Hitze und Wasserarmheit der Wüste macht das überleben schwer und manche behaupten hier sei zusätzlich das Jagdgebiet der letzten [[Drachen]]. Nach Westen hin geht die Sandwüste in eine Steinwüste über und verläuft sich dann in einen Dschungel.
 ## Sonstiges
+
 
 > [!note|bg-c-blue]- Tabellen
 > ``` dataview
@@ -47,6 +48,6 @@ publish: true
 > ``` dataview
 > TABLE WITHOUT ID link(file.name) AS Quest, status AS Status
 > FROM !"99 - Meta"
-> WHERE contains(location, this.file.link) AND contains(tags, "#Story")
+> WHERE (contains(locations, this.file.link) OR contains(location, this.file.link)) AND contains(tags, "#Story")
 > SORT file.name ASC
 > ```
