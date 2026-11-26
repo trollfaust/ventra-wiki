@@ -1,6 +1,6 @@
 ---
 title: Home
-publish: false
+publish: true
 ---
 ## Orte
 
