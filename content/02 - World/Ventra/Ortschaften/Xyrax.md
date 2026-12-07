@@ -34,7 +34,7 @@ publish: true
 | `INPUT[LocationType][inlineSelect:type]` | `INPUT[LandType][inlineListSuggester:subType]`(Land)<br>`INPUT[SettlementType][inlineListSuggester:subType]`(Ortschaft)<br>`INPUT[POIType][inlineListSuggester:subType]`(POI) | `INPUT[inlineListSuggester(optionQuery(#Location AND !"99 - Meta"), useLinks(partial)):location]` | `INPUT[number:population]` | `INPUT[inlineListSuggester(optionQuery(#Organisation OR #Character AND !"99 - Meta"), useLinks(partial)):dominion]` | `INPUT[GovernmentType][inlineListSuggester:governmenttype]` | `INPUT[Goods][inlineListSuggester:import]` | `INPUT[Goods][inlineListSuggester:export]` | `INPUT[inlineListSuggester(optionQuery(#Language AND !"99 - Meta"), useLinks(partial)):languages]` | `INPUT[imageSuggester(class(input-image),optionQuery("")):art]` | `INPUT[toggle:publish]` |
 
 
-Xyrax ist die Haputstadt des [[Xyraxisches Reich|Xyraxischen Reiches]]. Hier findet man den Thron des [[Shar]] und den [[Ministerstab]]. Xyrax liegt am der südlichen Küste [[Jal-Kaho|Jal-Kahos]], der größten Insel der [[Splitterlande]], an der Mündung des Flusses [[Tuk-Nei]].
+Xyrax ist die Hauptstadt des [[Xyraxisches Reich|Xyraxischen Reiches]]. Hier findet man den Thron des [[Shar]] und den [[Ministerstab]]. Xyrax liegt am der südlichen Küste [[Jal-Kaho|Jal-Kahos]], der größten Insel der [[Splitterlande]], an der Mündung des Flusses [[Tuk-Nei]].
 ## Sonstiges
 
 
